@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+.idea/
+*.bin
+*.elf
+*.map
